@@ -1,0 +1,20 @@
+2025-12-14 21:38:40.921+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2025-12-14 21:38:40.942+0000 INFO  Starting...
+2025-12-14 21:38:41.831+0000 INFO  This instance is ServerId{3ed5a624} (3ed5a624-447d-4573-aa73-5684b18bda95)
+2025-12-14 21:38:42.883+0000 INFO  ======== Neo4j 2025.10.1 ========
+2025-12-14 21:38:53.065+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2025-12-14 21:39:02.769+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2025-12-14 21:39:03.549+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2025-12-14 21:39:03.550+0000 INFO  Remote interface available at http://localhost:7474/
+2025-12-14 21:39:03.560+0000 INFO  id: 9B04D7CB2B21EDE6FFEDCB20A4AC5413CD091B41B1E7C686886858F5C68F1C47
+2025-12-14 21:39:03.561+0000 INFO  name: system
+2025-12-14 21:39:03.561+0000 INFO  creationDate: 2025-12-14T21:38:44.004Z
+2025-12-14 21:39:03.562+0000 INFO  Started.
+2025-12-14 21:39:19.824+0000 WARN  [bolt-5] The client is unauthorized due to authentication failure.
+2025-12-14 21:39:19.846+0000 WARN  [bolt-6] The client is unauthorized due to authentication failure.
+2025-12-14 21:39:19.869+0000 WARN  [bolt-7] The client is unauthorized due to authentication failure.
+2025-12-14 21:39:19.918+0000 WARN  [bolt-8] The client has provided incorrect authentication details too many times in a row.
+2025-12-14 21:39:19.918+0000 WARN  [bolt-9] The client has provided incorrect authentication details too many times in a row.
+2025-12-14 21:39:19.949+0000 WARN  [bolt-12] The client has provided incorrect authentication details too many times in a row.
+2025-12-14 22:09:39.582+0000 INFO  Neo4j Server shutdown initiated by request
+2025-12-14 22:09:39.583+0000 INFO  Stopping...
